@@ -1,1 +1,3 @@
-Welcome to the mappress wiki!
+Welcome to JEO wiki!
+
+Here are some quick links:
