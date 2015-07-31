@@ -18,7 +18,6 @@ JEO wants to help journalists and NGOs to improve storytelling with maps. Creati
  - Customizable marker icons that can be associated to categories, custom taxonomies or posts directly.
  - Map markers query integrated to posts query.
  - GeoJSON API (any content /?geojson gives the geojson output). E.g.: yourwebsite.com/category/one/?geojson
- - Extensive hooks with documentation yet to come
  - Support [qTranslate](https://wordpress.org/plugins/qtranslate/) multilanguage plugin
 
 ## User tutorials
