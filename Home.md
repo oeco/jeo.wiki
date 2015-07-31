@@ -27,6 +27,9 @@ JEO wants to help journalists and NGOs to improve storytelling with maps. Creati
 
 ## Developer documentation
 
+ - [Template Tags](Template-Tags)
+  - [General settings](Template-Tags#general-settings)
+  - [Map](Template-Tags#map)
  - [Action hooks](Action-hooks)
   - [Core](Action-hooks#core-action-hooks)
   - [Layers](Action-hooks#layers-action-hooks)
