@@ -5,6 +5,10 @@
 
 ## Developer documentation
 
+### Tutorials
+
+ - [Starting a child theme](Starting-a-child-theme)
+
 ### [Template Tags](Template-Tags)
  - [General settings](Template-Tags#general-settings)
  - [Map](Template-Tags#map)
