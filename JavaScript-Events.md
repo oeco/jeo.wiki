@@ -2,7 +2,7 @@
 
 ### mapReady
 
-## Markers events
+## Marker events
 
 ### markersReady
 
