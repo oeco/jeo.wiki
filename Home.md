@@ -6,6 +6,21 @@ You can post geotagged stories and create richly designed pages for each one of 
 
 JEO wants to help journalists and NGOs to improve storytelling with maps. Creating a child theme with all its functionality is easy since it contains all the necessary hooks to customize layouts and data visualization.
 
+## Features
+
+ - Leaflet map library
+ - Custom tile layers
+ - [MapBox](http://mapbox.com/) maps
+ - [CartoDB](http://cartodb.com/) maps
+ - Layer filtering options, allowing you to mix tile layer, MapBox and CartoDB.
+ - Geocoding WordPress posts using OpenStreetMaps or Google Maps supporting custom post types.
+ - Google Street View support for Google Maps geocoding.
+ - Customizable marker icons that can be associated to categories, custom taxonomies or posts directly.
+ - Map markers query integrated to posts query.
+ - GeoJSON API (any content /?geojson gives the geojson output). E.g.: yourwebsite.com/category/one/?geojson
+ - Extensive hooks with documentation yet to come
+ - Support [qTranslate](https://wordpress.org/plugins/qtranslate/) multilanguage plugin
+
 ## User tutorials
 
  - [Creating a map](Creating-a-map)
