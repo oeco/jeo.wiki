@@ -1,4 +1,4 @@
-# Developer docs
+## Developer docs
 
  - [Action hooks](Action-hooks)
   - [Core](Action-hooks#core-action-hooks)
