@@ -6,12 +6,13 @@ You can post geotagged stories and create richly designed pages for each one of 
 
 JEO wants to help journalists and NGOs to improve storytelling with maps. Creating a child theme with all its functionality is easy since it contains all the necessary hooks to customize layouts and data visualization.
 
+## User tutorials
+
+ - [Creating a map](Creating-a-map)
+ - [Managing map groups](Managing-map-groups)
+
 ## Developer documentation
 
  - [Action hooks](Action-hooks)
  - [Filter hooks](Filter-hooks)
  - [JavaScript Events](JavaScript-Events)
-
-## Theme tutorials
-
- - [Managing map groups](Managing-map-groups)
