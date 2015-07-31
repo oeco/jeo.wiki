@@ -1,3 +1,8 @@
+## User tutorials
+
+ - [Creating a map](Creating-a-map)
+ - [Managing map groups](Managing-map-groups)
+
 ## Developer docs
 
  - [Action hooks](Action-hooks)
