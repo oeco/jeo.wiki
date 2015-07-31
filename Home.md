@@ -10,6 +10,7 @@ JEO wants to help journalists and NGOs to improve storytelling with maps. Creati
 
  - [Action hooks](Action-hooks)
  - [Filter hooks](Filter-hooks)
+ - [JavaScript Events](JavaScript-Events)
 
 ## Theme tutorials
 
