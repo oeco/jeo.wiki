@@ -1,8 +1,32 @@
-# Core action hooks
+## Core action hooks
 
-## jeo_init
+### jeo_init
 
-## jeo_enqueue_scripts
+#### Description
+
+This action is called after JEO has loaded. Useful for plugging new features for JEO.
+
+#### Usage
+
+```php
+function my_jeo_plugin_init() {
+  // Do something here
+}
+add_action('jeo_init', 'my_jeo_plugin_init');
+```
+
+### jeo_enqueue_scripts
+
+#### Description
+
+This action is called after JEO core scripts has been loaded.
+
+#### Usage
+
+function my_jeo_scripts() {
+  wp_enqueue_script('jeo-dependent-script', get_stylesheet_directory_uri() . '/js/script.js');
+}
+add_action('jeo_enqueue_scripts', 'my_jeo_scripts');
 
 ## jeo_map_setup_options
 
