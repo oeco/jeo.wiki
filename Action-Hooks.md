@@ -17,6 +17,8 @@ add_action('jeo_init', 'my_jeo_plugin_init');
 ?>
 ```
 
+---
+
 ### jeo_enqueue_scripts
 
 #### Description
@@ -33,6 +35,8 @@ function my_jeo_scripts() {
 add_action('jeo_enqueue_scripts', 'my_jeo_scripts');
 ?>
 ```
+
+---
 
 ### jeo_map_setup_options
 
@@ -59,6 +63,8 @@ add_action('jeo_map_setup_options', 'my_new_setting');
 ?>
 ```
 
+---
+
 ### jeo_pre_get_map
 
 #### Description
@@ -81,6 +87,8 @@ add_action('jeo_pre_get_map', 'my_pre_get_map');
 ?>
 ```
 
+---
+
 ## Embed action hooks
 
 ### jeo_before_embed
@@ -102,6 +110,8 @@ add_action('jeo_before_embed', 'my_before_embed_content');
 ?>
 ```
 
+---
+
 ### jeo_after_embed
 
 #### Description
@@ -120,6 +130,8 @@ function my_after_embed_content() {
 add_action('jeo_after_embed', 'my_before_embed_content');
 ?>
 ```
+
+---
 
 ## Layers action hooks
 
